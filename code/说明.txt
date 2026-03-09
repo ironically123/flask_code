@@ -1,0 +1,18 @@
+
+【项目配置与运行】
+0、安装MySQL数据库（8.0），Navicat软件打开本地MySQL数据库
+     新建数据库weiboarticle，将weiboarticle.sql文件导入
+    默认：MySQL账号root  密码 123456
+1、pycharm打开整个项目文件夹
+2、配置本地Python环境 （选择自己的python编译器，建议创建一个虚拟环境）
+3、安装依赖库，在终端窗口（Teminal）输入命令：
+pip install -r requirements.txt -i https://pypi.mirrors.ustc.edu.cn/simple/
+4、启动项目，运行app.py
+5、浏览器打开网站：
+http://127.0.0.1:5000/
+
+
+
+账号 admins  密码 admins
+账号admin   密码123456
+
